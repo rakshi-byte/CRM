@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Env (secrets)
+server/.env
+client/.env
+.env
+.env.local
+
+# Build
+client/dist/
+
+# Runtime / local data
+server/data/*.json
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db
